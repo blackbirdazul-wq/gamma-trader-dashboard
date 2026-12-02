@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "latest": {
-    "collected_at": "2026-11-30T23:58:53.666293+00:00",
+    "collected_at": "2026-12-02T08:39:48.380098+00:00",
     "summaries": {
       "GLOBAL": {
-        "label": "INCONCLUSIVO",
-        "score": 1,
-        "valid": 1
+        "label": "RISK OFF",
+        "score": -2,
+        "valid": 3
       },
       "BRASIL": {
         "label": "INCONCLUSIVO",
-        "score": 1,
-        "valid": 2
+        "score": 0,
+        "valid": 0
       },
       "JUROS": {
         "label": "INCONCLUSIVO",
@@ -23,146 +23,146 @@
       "ES": {
         "code": "ES",
         "name": "S&P 500 futuro",
-        "price": 7371.5,
-        "pct": 0.8654602675058909,
-        "time": "2026-11-30T20:45:00-03:00",
-        "age": 13.894438216666666,
-        "move": 0.07466739071408934,
+        "price": 7399.75,
+        "pct": -0.20902869087353615,
+        "time": "2026-12-02T05:25:00-03:00",
+        "age": 14.806334966666666,
+        "move": 0.05746737881144881,
         "valid": true,
         "reason": "Cotação válida pelo limite de 45 min",
-        "reference": "2026-11-27"
+        "reference": "2026-12-01"
       },
       "DXY": {
         "code": "DXY",
         "name": "Índice do dólar",
-        "price": 104.4229965209961,
-        "pct": 0.3970717972149318,
-        "time": "2026-11-30T20:00:00-03:00",
-        "age": 58.89443821666667,
-        "move": -0.001921504144675179,
-        "valid": false,
-        "reason": "COTAÇÃO ANTIGA — fora do score",
-        "reference": "2026-11-27"
+        "price": 104.70899963378906,
+        "pct": -0.010505716945974353,
+        "time": "2026-12-02T05:25:00-03:00",
+        "age": 14.806334966666666,
+        "move": -0.04868509106661367,
+        "valid": true,
+        "reason": "Cotação válida pelo limite de 45 min",
+        "reference": "2026-12-01"
       },
       "VIX": {
         "code": "VIX",
         "name": "Volatilidade",
-        "price": 21.959999084472656,
-        "pct": -7.76984637952618,
-        "time": "2026-11-30T18:15:00-03:00",
-        "age": 163.89443821666666,
-        "move": -0.36298469932606325,
-        "valid": false,
-        "reason": "COTAÇÃO ANTIGA — fora do score",
-        "reference": "2026-11-27"
+        "price": 19.889999389648438,
+        "pct": 3.271023641120574,
+        "time": "2026-12-02T05:20:00-03:00",
+        "age": 19.806334966666668,
+        "move": null,
+        "valid": true,
+        "reason": "Cotação válida pelo limite de 45 min",
+        "reference": "2026-12-01"
       },
       "EWZ": {
         "code": "EWZ",
         "name": "ETF Brasil",
-        "price": 33.41,
-        "pct": 0.8756071179581104,
-        "time": "2026-11-30T19:45:00-03:00",
-        "age": 73.89443821666667,
+        "price": 32.5121,
+        "pct": -2.2780295982437138,
+        "time": "2026-12-01T21:35:00-03:00",
+        "age": 484.80633496666667,
         "move": null,
         "valid": false,
         "reason": "COTAÇÃO ANTIGA — fora do score",
-        "reference": "2026-11-27"
+        "reference": "2026-11-30"
       },
       "VALE": {
         "code": "VALE",
         "name": "Vale ADR",
-        "price": 10.3201,
-        "pct": 0.48782414803549834,
-        "time": "2026-11-30T20:35:00-03:00",
-        "age": 23.894438216666668,
+        "price": 10.1718,
+        "pct": -1.531461034602788,
+        "time": "2026-12-01T21:05:00-03:00",
+        "age": 514.8063349666667,
         "move": null,
-        "valid": true,
-        "reason": "Cotação válida pelo limite de 45 min",
-        "reference": "2026-11-27"
+        "valid": false,
+        "reason": "COTAÇÃO ANTIGA — fora do score",
+        "reference": "2026-11-30"
       },
       "PBR": {
         "code": "PBR",
         "name": "Petrobras ADR",
-        "price": 16.84,
-        "pct": -9.061038586111181e-07,
-        "time": "2026-11-30T20:20:00-03:00",
-        "age": 38.89443821666667,
-        "move": null,
-        "valid": true,
-        "reason": "Cotação válida pelo limite de 45 min",
-        "reference": "2026-11-27"
+        "price": 16.89,
+        "pct": 0.7155607570706657,
+        "time": "2026-12-01T21:40:00-03:00",
+        "age": 479.80633496666667,
+        "move": -0.04556833178479547,
+        "valid": false,
+        "reason": "COTAÇÃO ANTIGA — fora do score",
+        "reference": "2026-11-30"
       },
       "NQ": {
         "code": "NQ",
         "name": "Nasdaq futuro • confirmação adicional",
-        "price": 27172.5,
-        "pct": 1.522510741640204,
-        "time": "2026-11-30T20:45:00-03:00",
-        "age": 13.894438216666666,
-        "move": 0.08748100741287068,
+        "price": 27343.0,
+        "pct": -0.7990712270867895,
+        "time": "2026-12-02T05:25:00-03:00",
+        "age": 14.806334966666666,
+        "move": 0.0237777330675204,
         "valid": true,
         "reason": "Cotação válida pelo limite de 45 min",
-        "reference": "2026-11-27"
+        "reference": "2026-12-01"
       },
       "DI1F27": {
         "code": "DI1F27",
         "name": "DI janeiro/2027",
-        "price": 13.679,
-        "pct": -0.036539023677284455,
-        "bp": -0.5,
-        "adjustment": 13.684,
+        "price": 13.669,
+        "pct": 0.0,
+        "bp": 0.0,
+        "adjustment": 13.669,
         "time": null,
         "age": null,
         "move": null,
         "valid": false,
         "reason": "SEM HORÁRIO DO NEGÓCIO — fora do score",
         "reference": null,
-        "snapshot": "2026-11-30 20:58:52"
+        "snapshot": "2026-12-02 05:39:47"
       },
       "DI1F29": {
         "code": "DI1F29",
         "name": "DI janeiro/2029",
-        "price": 13.54,
-        "pct": -0.09591972257065873,
-        "bp": -1.3,
-        "adjustment": 13.553,
+        "price": 13.605,
+        "pct": -0.20538399471868862,
+        "bp": -2.8,
+        "adjustment": 13.633,
         "time": null,
         "age": null,
         "move": null,
         "valid": false,
         "reason": "SEM HORÁRIO DO NEGÓCIO — fora do score",
         "reference": null,
-        "snapshot": "2026-11-30 20:58:52"
+        "snapshot": "2026-12-02 05:39:47"
       },
       "DI1F31": {
         "code": "DI1F31",
         "name": "DI janeiro/2031",
-        "price": 13.8,
-        "pct": -0.1591665460859426,
+        "price": 13.89,
+        "pct": -0.1581368602645239,
         "bp": -2.2,
-        "adjustment": 13.822,
+        "adjustment": 13.912,
         "time": null,
         "age": null,
         "move": null,
         "valid": false,
         "reason": "SEM HORÁRIO DO NEGÓCIO — fora do score",
         "reference": null,
-        "snapshot": "2026-11-30 20:58:52"
+        "snapshot": "2026-12-02 05:39:47"
       },
       "DI1F33": {
         "code": "DI1F33",
         "name": "DI janeiro/2033",
-        "price": 14.0,
-        "pct": -0.1070281840884757,
-        "bp": -1.5,
-        "adjustment": 14.015,
+        "price": 14.085,
+        "pct": -0.21960895437800332,
+        "bp": -3.1,
+        "adjustment": 14.116,
         "time": null,
         "age": null,
         "move": null,
         "valid": false,
         "reason": "SEM HORÁRIO DO NEGÓCIO — fora do score",
         "reference": null,
-        "snapshot": "2026-11-30 20:58:52"
+        "snapshot": "2026-12-02 05:39:47"
       }
     },
     "notes": [
@@ -3039,6 +3039,175 @@
           "reason": "SEM HORÁRIO DO NEGÓCIO — fora do score",
           "reference": null,
           "snapshot": "2026-11-30 20:58:52"
+        }
+      },
+      "notes": [
+        "Dados insuficientes para comparar Global e Brasil com direção completa."
+      ]
+    },
+    {
+      "collected_at": "2026-12-02T08:39:48.380098+00:00",
+      "summaries": {
+        "GLOBAL": {
+          "label": "RISK OFF",
+          "score": -2,
+          "valid": 3
+        },
+        "BRASIL": {
+          "label": "INCONCLUSIVO",
+          "score": 0,
+          "valid": 0
+        },
+        "JUROS": {
+          "label": "INCONCLUSIVO",
+          "score": 0,
+          "valid": 0
+        }
+      },
+      "quotes": {
+        "ES": {
+          "code": "ES",
+          "name": "S&P 500 futuro",
+          "price": 7399.75,
+          "pct": -0.20902869087353615,
+          "time": "2026-12-02T05:25:00-03:00",
+          "age": 14.806334966666666,
+          "move": 0.05746737881144881,
+          "valid": true,
+          "reason": "Cotação válida pelo limite de 45 min",
+          "reference": "2026-12-01"
+        },
+        "DXY": {
+          "code": "DXY",
+          "name": "Índice do dólar",
+          "price": 104.70899963378906,
+          "pct": -0.010505716945974353,
+          "time": "2026-12-02T05:25:00-03:00",
+          "age": 14.806334966666666,
+          "move": -0.04868509106661367,
+          "valid": true,
+          "reason": "Cotação válida pelo limite de 45 min",
+          "reference": "2026-12-01"
+        },
+        "VIX": {
+          "code": "VIX",
+          "name": "Volatilidade",
+          "price": 19.889999389648438,
+          "pct": 3.271023641120574,
+          "time": "2026-12-02T05:20:00-03:00",
+          "age": 19.806334966666668,
+          "move": null,
+          "valid": true,
+          "reason": "Cotação válida pelo limite de 45 min",
+          "reference": "2026-12-01"
+        },
+        "EWZ": {
+          "code": "EWZ",
+          "name": "ETF Brasil",
+          "price": 32.5121,
+          "pct": -2.2780295982437138,
+          "time": "2026-12-01T21:35:00-03:00",
+          "age": 484.80633496666667,
+          "move": null,
+          "valid": false,
+          "reason": "COTAÇÃO ANTIGA — fora do score",
+          "reference": "2026-11-30"
+        },
+        "VALE": {
+          "code": "VALE",
+          "name": "Vale ADR",
+          "price": 10.1718,
+          "pct": -1.531461034602788,
+          "time": "2026-12-01T21:05:00-03:00",
+          "age": 514.8063349666667,
+          "move": null,
+          "valid": false,
+          "reason": "COTAÇÃO ANTIGA — fora do score",
+          "reference": "2026-11-30"
+        },
+        "PBR": {
+          "code": "PBR",
+          "name": "Petrobras ADR",
+          "price": 16.89,
+          "pct": 0.7155607570706657,
+          "time": "2026-12-01T21:40:00-03:00",
+          "age": 479.80633496666667,
+          "move": -0.04556833178479547,
+          "valid": false,
+          "reason": "COTAÇÃO ANTIGA — fora do score",
+          "reference": "2026-11-30"
+        },
+        "NQ": {
+          "code": "NQ",
+          "name": "Nasdaq futuro • confirmação adicional",
+          "price": 27343.0,
+          "pct": -0.7990712270867895,
+          "time": "2026-12-02T05:25:00-03:00",
+          "age": 14.806334966666666,
+          "move": 0.0237777330675204,
+          "valid": true,
+          "reason": "Cotação válida pelo limite de 45 min",
+          "reference": "2026-12-01"
+        },
+        "DI1F27": {
+          "code": "DI1F27",
+          "name": "DI janeiro/2027",
+          "price": 13.669,
+          "pct": 0.0,
+          "bp": 0.0,
+          "adjustment": 13.669,
+          "time": null,
+          "age": null,
+          "move": null,
+          "valid": false,
+          "reason": "SEM HORÁRIO DO NEGÓCIO — fora do score",
+          "reference": null,
+          "snapshot": "2026-12-02 05:39:47"
+        },
+        "DI1F29": {
+          "code": "DI1F29",
+          "name": "DI janeiro/2029",
+          "price": 13.605,
+          "pct": -0.20538399471868862,
+          "bp": -2.8,
+          "adjustment": 13.633,
+          "time": null,
+          "age": null,
+          "move": null,
+          "valid": false,
+          "reason": "SEM HORÁRIO DO NEGÓCIO — fora do score",
+          "reference": null,
+          "snapshot": "2026-12-02 05:39:47"
+        },
+        "DI1F31": {
+          "code": "DI1F31",
+          "name": "DI janeiro/2031",
+          "price": 13.89,
+          "pct": -0.1581368602645239,
+          "bp": -2.2,
+          "adjustment": 13.912,
+          "time": null,
+          "age": null,
+          "move": null,
+          "valid": false,
+          "reason": "SEM HORÁRIO DO NEGÓCIO — fora do score",
+          "reference": null,
+          "snapshot": "2026-12-02 05:39:47"
+        },
+        "DI1F33": {
+          "code": "DI1F33",
+          "name": "DI janeiro/2033",
+          "price": 14.085,
+          "pct": -0.21960895437800332,
+          "bp": -3.1,
+          "adjustment": 14.116,
+          "time": null,
+          "age": null,
+          "move": null,
+          "valid": false,
+          "reason": "SEM HORÁRIO DO NEGÓCIO — fora do score",
+          "reference": null,
+          "snapshot": "2026-12-02 05:39:47"
         }
       },
       "notes": [
